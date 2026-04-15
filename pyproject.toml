@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hashid"
+version = "0.1.0"
+description = "Identify unknown hash strings by format. Rule-based classifier with confidence scoring, zero dependencies, 15+ formats."
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [
+    { name = "SEN 合同会社" }
+]
+requires-python = ">=3.10"
+keywords = ["hash", "security", "ctf", "hashcat", "identifier", "cli"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Intended Audience :: System Administrators",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Security",
+    "Topic :: Utilities",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.scripts]
+hashid = "hashid.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/sen-ltd/hashid"
+Issues = "https://github.com/sen-ltd/hashid/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

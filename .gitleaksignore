@@ -1,0 +1,5 @@
+# Canonical public hash test vectors (md5/sha1 of "password") — not real secrets.
+/Users/me/Code/sen/portfolio/repos/hashid/tests/test_classifier.py:generic-api-key:7
+/Users/me/Code/sen/portfolio/repos/hashid/tests/test_classifier.py:generic-api-key:8
+/Users/me/Code/sen/portfolio/repos/hashid/tests/test_rules.py:generic-api-key:43
+/Users/me/Code/sen/portfolio/repos/hashid/tests/test_rules.py:generic-api-key:44
