@@ -167,3 +167,9 @@ That's the whole engine. Everything else is rules and tests.
 ## License
 
 MIT. See [LICENSE](./LICENSE).
+
+<!-- sen-publish:links -->
+## Links
+
+- 📝 dev.to: https://dev.to/sendotltd/building-a-hash-identifier-without-ml-just-rules-scores-and-honesty-about-ambiguity-43c9
+<!-- /sen-publish:links -->
